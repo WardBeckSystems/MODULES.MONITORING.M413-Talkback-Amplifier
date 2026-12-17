@@ -16,6 +16,8 @@ Ward-Beck Systems M413, 1969|2. Wiki page: [M413 on WBSps.ca](https://wardbecksy
 
 **On the WBSps forum (2006|39 - 2014|47):** [3 topics](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [12 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 <!-- /module data -->
 
 ## Photos
